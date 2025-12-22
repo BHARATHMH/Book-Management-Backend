@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Book Management</h2>
+
+        <div class="form-container">
+            <label>Book ID:</label>
+            <input type="text" id="bookId" placeholder="Enter ID">
+
+            <label>Book Name:</label>
+            <input type="text" id="bookName" placeholder="Enter Name">
+
+            <label>Author:</label>
+            <input type="text" id="bookAuthor" placeholder="Enter Author">
+
+            <div class="buttons">
+                <button id="addBtn">Add Book</button>
+                <button id="clearBtn">Clear</button>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Author</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="bookTableBody">
+                <!-- Books will appear here -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
