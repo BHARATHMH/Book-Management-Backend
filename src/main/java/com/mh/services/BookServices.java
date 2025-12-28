@@ -7,13 +7,13 @@ import org.springframework.stereotype.Service;
 import org.springframework.web.bind.annotation.RequestBody;
 
 import com.mh.models.Book;
-import com.mh.repository.Bookrepository;
+import com.mh.repository.BookRepository;
 
 @Service
 public class BookServices {
 
 	@Autowired
-	Bookrepository br;
+	BookRepository br;
 
 	public List<Book> getAllBooks() {
 		return (List<Book>)br.findAll();

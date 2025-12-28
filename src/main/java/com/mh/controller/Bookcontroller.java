@@ -17,7 +17,7 @@ import com.mh.services.BookServices;
 
 @CrossOrigin(origins = "*")
 @RestController
-public class Bookcontroller {
+public class BookController {
 	@Autowired
 	BookServices bs;
 

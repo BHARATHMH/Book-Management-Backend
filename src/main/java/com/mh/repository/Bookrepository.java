@@ -6,7 +6,7 @@ import org.springframework.stereotype.Repository;
 import com.mh.models.Book;
 
 @Repository
-public interface Bookrepository extends CrudRepository<Book ,Integer >{	
+public interface BookRepository extends CrudRepository<Book ,Integer >{	
 	public Book findById(int id);
 }
 						
