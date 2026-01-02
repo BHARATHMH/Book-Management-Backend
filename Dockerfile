@@ -1,13 +1,16 @@
-FROM eclipse-temurin:17-jdk-alpine
+# Use lightweight JRE instead of JDK (VERY IMPORTANT)
+FROM eclipse-temurin:17-jre-alpine
 
-# Set working directory inside container
+# Set working directory
 WORKDIR /app
 
-# Copy the JAR file
+# Copy the jar file
 COPY target/Spring-book.jar app.jar
 
-# Expose the Spring Boot port
+# Expose Spring Boot port
 EXPOSE 8080
 
-# Run the Spring Boot application
-ENTRYPOINT ["java", "-jar", "app.jar"]
+# Run the application
+ENTRYPOINT ["java","-jar","app.jar"]
+
+
