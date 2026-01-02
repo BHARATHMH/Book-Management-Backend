@@ -11,7 +11,7 @@
 	<groupId>com.mh</groupId>
 	<artifactId>SpringBoot_Book</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<packaging>war</packaging>
+	<packaging>jar</packaging>
 	<name>SpringBoot_Book</name>
 	<description>Book CRUD Application</description>
 	<url/>
@@ -69,6 +69,7 @@
 	</dependencies>
 
 	<build>
+	<finalName>Spring-book</finalName>
 		<plugins>
 			<plugin>
 				<groupId>org.springframework.boot</groupId>

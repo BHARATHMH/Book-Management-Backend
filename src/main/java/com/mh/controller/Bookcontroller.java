@@ -20,7 +20,6 @@ import com.mh.services.BookServices;
 public class BookController {
 	@Autowired
 	BookServices bs;
-
 	@GetMapping("book")
 	public List<Book> getAllBooks() {
 		return bs.getAllBooks();
@@ -43,5 +42,4 @@ public class BookController {
 	public String delete(@PathVariable("id") int bid) {
 		return bs.delete(bid);
 	}
-	
 }
